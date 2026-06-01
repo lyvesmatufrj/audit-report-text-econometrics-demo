@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Private/raw documents and data
+data/private/
+data/raw/
+*.pdf
+*.doc
+*.docx
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.dta
+
+# Logs and generated intermediates
+*.log
+*.smcl
+outputs/logs/
+outputs/intermediate/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

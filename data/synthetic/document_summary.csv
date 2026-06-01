@@ -1,0 +1,4 @@
+document_id,word_count,sentence_count,character_count,avg_word_length,words_per_sentence
+report_a,45,3,292,6.488888888888889,15.0
+report_b,33,3,249,7.545454545454546,11.0
+report_c,35,3,224,6.4,11.666666666666666

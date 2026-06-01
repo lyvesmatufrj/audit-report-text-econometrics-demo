@@ -1,0 +1,7 @@
+document_id,source_file,text
+report_a,report_a.txt,"The independent auditor reviewed the financial statements and identified consistent controls over revenue recognition. Management disclosed relevant assumptions and described the main risks with clear language. The report notes one uncertainty related to supplier concentration, but concludes that the evidence is sufficient for the period.
+"
+report_b,report_b.txt,"The report presents several operational weaknesses and delayed reconciliations. Management implemented corrective procedures after the reporting date. The auditor emphasizes uncertainty about recoverability of selected assets and recommends additional monitoring of internal controls.
+"
+report_c,report_c.txt,"Financial disclosures are concise and describe stable margins, lower leverage and improved liquidity. The auditor did not identify material restrictions in the procedures performed. The document uses direct language and provides sufficient context for investors.
+"

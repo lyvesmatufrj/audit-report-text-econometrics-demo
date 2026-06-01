@@ -1,0 +1,5 @@
+check,passed
+required_columns,True
+unique_document_year,True
+no_missing_text_metrics,True
+nonnegative_word_count,True

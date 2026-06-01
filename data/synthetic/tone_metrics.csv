@@ -1,0 +1,4 @@
+document_id,positive_count,negative_count,tone_score
+report_a,3,1,44.44444444444444
+report_b,0,3,-90.9090909090909
+report_c,3,0,85.71428571428571

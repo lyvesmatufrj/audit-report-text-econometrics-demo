@@ -1,0 +1,4 @@
+document_id,mentions_uncertainty,mentions_controls,mentions_restriction
+report_a,1,1,0
+report_b,1,1,0
+report_c,0,0,1
